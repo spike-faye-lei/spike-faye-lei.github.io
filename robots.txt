@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spike-faye-lei.github.io/sitemap.xml

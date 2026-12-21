@@ -1,0 +1,15 @@
+{
+  "name": "Hu Lei | Independent Developer",
+  "short_name": "Hu Lei",
+  "description": "AI systems, built to be verified. AI engineering, full-stack development, edge AI and HarmonyOS.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#14211c",
+  "icons": [
+    { "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

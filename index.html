@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hu Lei | Independent Developer — AI Engineering &amp; Edge AI</title>
+  <meta name="description" content="Portfolio of Hu Lei, an independent developer building verifiable AI systems across AI engineering, full-stack development, edge AI and HarmonyOS.">
+  <meta name="author" content="Hu Lei">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b110e" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://spike-faye-lei.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var theme = localStorage.getItem('hl-theme');
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        root.dataset.theme = theme;
+        var lang = localStorage.getItem('hl-lang');
+        if (lang === 'zh' || lang === 'en') root.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      } catch (error) {}
+      root.classList.add('js');
+      window.setTimeout(function () {
+        if (!window.__hlReady) root.classList.remove('js');
+      }, 3000);
+    })();
+  </script>
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hu Lei | Independent Developer">
+  <meta property="og:url" content="https://spike-faye-lei.github.io/">
+  <meta property="og:title" content="Hu Lei | Independent Developer">
+  <meta property="og:description" content="AI systems, built to be verified. AI engineering, full-stack development, edge AI and HarmonyOS — with the evidence and its limits.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://spike-faye-lei.github.io/assets/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hu Lei — Independent Developer. AI systems, built to be verified.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hu Lei | Independent Developer">
+  <meta name="twitter:description" content="AI systems, built to be verified. AI engineering, full-stack development, edge AI and HarmonyOS.">
+  <meta name="twitter:image" content="https://spike-faye-lei.github.io/assets/og-card.png">
+  <meta name="twitter:image:alt" content="Hu Lei — Independent Developer. AI systems, built to be verified.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://spike-faye-lei.github.io/#person",
+        "name": "Hu Lei",
+        "jobTitle": "Independent Developer",
+        "url": "https://spike-faye-lei.github.io/",
+        "image": "https://spike-faye-lei.github.io/assets/og-card.png",
+        "description": "Independent developer and AI application engineer working across AI engineering, full-stack development, edge AI and HarmonyOS.",
+        "knowsAbout": ["AI Engineering", "Full-Stack Development", "Edge AI", "Embedded Systems", "HarmonyOS Development", "Model Evaluation", "Multi-model Systems"],
+        "sameAs": ["https://github.com/spike-faye-lei"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://spike-faye-lei.github.io/#website",
+        "name": "Hu Lei | Independent Developer",
+        "url": "https://spike-faye-lei.github.io/",
+        "description": "Personal developer portfolio of Hu Lei: AI systems, built to be verified.",
+        "inLanguage": ["en", "zh-CN"],
+        "author": { "@id": "https://spike-faye-lei.github.io/#person" },
+        "about": { "@id": "https://spike-faye-lei.github.io/#person" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content"><span class="lang-en">Skip to content</span><span class="lang-zh">跳到正文</span></a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Hu Lei — Independent Developer, home">
+        <img class="brand-mark" src="assets/favicon.svg" width="36" height="36" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Hu Lei</span>
+          <span class="brand-sub">Independent Developer</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about" data-nav="about"><span class="lang-en">About</span><span class="lang-zh">关于</span></a>
+        <a href="#expertise" data-nav="expertise"><span class="lang-en">Expertise</span><span class="lang-zh">专长</span></a>
+        <a href="#work" data-nav="work"><span class="lang-en">Work</span><span class="lang-zh">项目</span></a>
+        <a href="#approach" data-nav="approach"><span class="lang-en">Approach</span><span class="lang-zh">方法</span></a>
+        <a href="#stack" data-nav="stack"><span class="lang-en">Toolkit</span><span class="lang-zh">技术栈</span></a>
+        <a href="https://github.com/spike-faye-lei" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Language / 语言">
+          <button type="button" data-lang-btn="en" class="is-active" aria-pressed="true" lang="en">EN</button>
+          <button type="button" data-lang-btn="zh" aria-pressed="false" lang="zh-CN">中文</button>
+        </div>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 15.2A8.4 8.4 0 0 1 8.8 3.8 8.4 8.4 0 1 0 20.2 15.2Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+    <a href="#about"><span class="lang-en">About</span><span class="lang-zh">关于</span><span aria-hidden="true">→</span></a>
+    <a href="#expertise"><span class="lang-en">Expertise</span><span class="lang-zh">专长</span><span aria-hidden="true">→</span></a>
+    <a href="#work"><span class="lang-en">Selected work</span><span class="lang-zh">代表项目</span><span aria-hidden="true">→</span></a>
+    <a href="#approach"><span class="lang-en">How I work</span><span class="lang-zh">工作方法</span><span aria-hidden="true">→</span></a>
+    <a href="#stack"><span class="lang-en">Toolkit</span><span class="lang-zh">技术栈</span><span aria-hidden="true">→</span></a>
+    <a class="mobile-ext" href="https://github.com/spike-faye-lei/Engineering-Portfolio" target="_blank" rel="noopener noreferrer"><span class="lang-en">Engineering-Portfolio on GitHub</span><span class="lang-zh">GitHub 上的 Engineering-Portfolio</span><span aria-hidden="true">↗</span></a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="hero-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span class="lang-en">Independent developer · Open to opportunities</span>
+              <span class="lang-zh">独立开发者 · 欢迎工作机会</span>
+            </div>
+            <h1 id="hero-title">
+              <span class="lang-en">I build AI systems that <em>earn their trust.</em></span>
+              <span class="lang-zh">我构建经得起<em>验证</em>的 AI 系统。</span>
+            </h1>
+            <p class="hero-lede lang-en">I'm <strong>Hu Lei</strong>, an independent developer turning models into dependable products across AI engineering, full-stack development, edge AI and HarmonyOS. I care about what works, how it is measured — and where the limits are.</p>
+            <p class="hero-lede lang-zh">我是<strong>胡磊</strong>，一名独立开发者，专注于把模型变成可靠的产品，工作覆盖 AI 工程、全栈开发、端侧 AI 与 HarmonyOS。我关心系统是否真正有效、如何被度量，以及它的边界在哪里。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#work">
+                <span class="lang-en">Explore selected work</span><span class="lang-zh">查看代表项目</span>
+                <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/spike-faye-lei/Engineering-Portfolio" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.23 3.28.94.1-.73.4-1.23.72-1.51-2.5-.29-5.14-1.25-5.14-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.64 5.25-5.16 5.53.41.35.77 1.04.77 2.1v3.12c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .7Z"/></svg>
+                <span class="lang-en">GitHub portfolio</span><span class="lang-zh">GitHub 作品集</span>
+              </a>
+            </div>
+            <div class="hero-meta" aria-label="Core disciplines">
+              <span><span class="lang-en">AI Engineering</span><span class="lang-zh">AI 工程</span></span>
+              <span><span class="lang-en">Full-Stack Development</span><span class="lang-zh">全栈开发</span></span>
+              <span><span class="lang-en">Edge AI &amp; HarmonyOS</span><span class="lang-zh">端侧 AI 与 HarmonyOS</span></span>
+            </div>
+          </div>
+
+          <aside class="proof-wrap" aria-label="Selected engineering evidence">
+            <div class="proof-card reveal">
+              <div class="proof-top">
+                <span class="proof-overline">Engineering ledger · 01</span>
+                <span class="proof-status"><i aria-hidden="true"></i><span class="lang-en">Public record</span><span class="lang-zh">公开记录</span></span>
+              </div>
+              <div class="ledger-kicker">
+                <strong>SmartKitchen</strong><span class="sep">·</span>
+                <span class="lang-en">4-member serving ensemble</span><span class="lang-zh">4 成员 serving 集成</span>
+              </div>
+              <div class="ledger-figure" aria-label="93.76 percent"><span>93.76</span><sup>%</sup></div>
+              <div class="ledger-caption">
+                <strong>Top-1</strong> ·
+                <span class="lang-en">internal validation · 25-class dishes</span><span class="lang-zh">内部验证 · 25 类菜品</span>
+              </div>
+              <div class="ledger-meter" aria-hidden="true"><span></span></div>
+              <div class="ledger-scale">
+                <span>0</span>
+                <span><span class="lang-en">2,511 / 2,678 correct</span><span class="lang-zh">2,511 / 2,678 正确</span></span>
+                <span>100</span>
+              </div>
+              <div class="ledger-list">
+                <div class="ledger-row">
+                  <span class="ledger-index">02</span>
+                  <div class="ledger-name">
+                    <strong><span class="lang-en">Hanlin Console</span><span class="lang-zh">Hanlin Console · 翰林控制台</span></strong>
+                    <span class="lang-en">Local-first multi-model workspace</span><span class="lang-zh">本地优先的多模型工作台</span>
+                  </div>
+                  <div class="ledger-result">
+                    <strong><span class="lang-en">186 passed</span><span class="lang-zh">186 通过</span></strong>
+                    <span class="lang-en">+ 1 skipped · audit copy</span><span class="lang-zh">+ 1 跳过 · 审计副本</span>
+                  </div>
+                </div>
+                <div class="ledger-row">
+                  <span class="ledger-index">03</span>
+                  <div class="ledger-name">
+                    <strong><span class="lang-en">FP32 ncnn</span><span class="lang-zh">FP32 ncnn 端侧</span></strong>
+                    <span class="lang-en">HarmonyOS API 24 x86_64 emulator</span><span class="lang-zh">HarmonyOS API 24 x86_64 模拟器</span>
+                  </div>
+                  <div class="ledger-result">
+                    <strong>24 / 25</strong>
+                    <span class="lang-en">emulator demo · not accuracy</span><span class="lang-zh">模拟器演示集 · 非准确率</span>
+                  </div>
+                </div>
+              </div>
+              <a class="ledger-link" href="#work">
+                <span class="lang-en">See the scope behind each figure</span><span class="lang-zh">查看每个数字背后的口径</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+            <p class="proof-footnote">
+              <span class="lang-en">From the public Engineering-Portfolio. Figures are scoped; not general-world accuracy or device benchmarks.</span>
+              <span class="lang-zh">数据来自公开的 Engineering-Portfolio。数字均带口径，不代表通用准确率或真机基准。</span>
+            </p>
+          </aside>
+        </div>
+
+        <div class="focus-strip reveal" role="list" aria-label="Focus areas">
+          <div class="focus-item" role="listitem"><span class="num">01</span><span class="name"><span class="lang-en">AI Engineering</span><span class="lang-zh">AI 工程</span></span></div>
+          <div class="focus-item" role="listitem"><span class="num">02</span><span class="name"><span class="lang-en">Full-Stack Development</span><span class="lang-zh">全栈开发</span></span></div>
+          <div class="focus-item" role="listitem"><span class="num">03</span><span class="name"><span class="lang-en">Edge AI &amp; Embedded Systems</span><span class="lang-zh">端侧 AI 与嵌入式系统</span></span></div>
+          <div class="focus-item" role="listitem"><span class="num">04</span><span class="name"><span class="lang-en">HarmonyOS Development</span><span class="lang-zh">HarmonyOS 开发</span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="eyebrow"><span class="lang-en">01 / About</span><span class="lang-zh">01 / 关于</span></p>
+            <h2 class="section-title about-title" id="about-title">
+              <span class="lang-en">Independent by design. <em>Evidence by default.</em></span>
+              <span class="lang-zh">独立构建，<em>以证据为准。</em></span>
+            </h2>
+          </div>
+          <div class="about-body reveal">
+            <p class="about-lead lang-en">I'm an independent developer and AI application engineer. My work sits where models meet real users: evaluation, inference, interfaces, permissions and the recovery paths in between.</p>
+            <p class="about-lead lang-zh">我是一名独立开发者与 AI 应用工程师。我的工作位于模型与真实用户的交汇处：评估、推理、界面、权限，以及它们之间的恢复路径。</p>
+            <p class="lang-en">Across <strong>SmartKitchen</strong> and <strong>Hanlin Console</strong>, I defined product and interaction, integrated clients with services and models, recorded performance and test evidence, and documented the release boundaries. AI coding and review assistants were used during development; decisions, integration and final verification remained mine.</p>
+            <p class="lang-zh">在 <strong>SmartKitchen（食光记）</strong> 与 <strong>Hanlin Console（翰林控制台）</strong> 项目中，我负责产品与交互定义、客户端与后端及模型的整合、性能与测试证据记录，以及发布边界的说明。开发过程中使用了 AI 编码与审查助手；最终决策、整合与验证由我本人负责。</p>
+            <p class="lang-en">This site is a short view of my public engineering portfolio. Every project, metric and limitation here comes from that record — no invented employers, clients or credentials, and no private source code.</p>
+            <p class="lang-zh">这个网站是我公开工程作品集的精炼入口。这里的每个项目、指标与限制都来自公开记录——没有虚构的雇主、客户或资质，也不包含私有源码。</p>
+            <div class="now-card">
+              <span class="now-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+              <div>
+                <span class="now-label"><span class="lang-en">Currently</span><span class="lang-zh">当前关注</span></span>
+                <p class="lang-en">Open to roles in AI application engineering, full-stack, edge AI, model evaluation and optimisation, and multi-model systems engineering. <a href="#contact">More on GitHub →</a></p>
+                <p class="lang-zh">开放 AI 应用工程、全栈开发、端侧 AI、模型评估与优化、多模型系统工程方向的工作机会。<a href="#contact">在 GitHub 了解更多 →</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise -->
+    <section class="section" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="lang-en">02 / Expertise</span><span class="lang-zh">02 / 专长</span></p>
+            <h2 class="section-title" id="expertise-title">
+              <span class="lang-en">Four disciplines. <em>One standard of proof.</em></span>
+              <span class="lang-zh">四个方向，<em>同一套验证标准。</em></span>
+            </h2>
+          </div>
+          <p class="section-intro lang-en">From model evaluation to the interface in someone's hand, I work across the layers that decide whether an AI product is useful, honest and robust.</p>
+          <p class="section-intro lang-zh">从模型评估到用户手中的界面，我跨越多个层次，去回答一个 AI 产品是否有用、诚实、可靠。</p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="expertise-card feature reveal">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.4"/></svg></span>
+              <span class="card-index" aria-hidden="true">01</span>
+            </div>
+            <h3><span class="lang-en">AI Engineering</span><span class="lang-zh">AI 工程</span></h3>
+            <p class="card-copy lang-en">Turning models into measured systems. I evaluate heterogeneous ensembles, distil compact students and keep the scope attached to every result. When a true INT8 attempt collapsed on the emulator, I rejected it and restored FP32.</p>
+            <p class="card-copy lang-zh">把模型变成可度量的系统。我评估异构集成、蒸馏紧凑的学生模型，并让每个结果都携带适用范围。真正尝试 ncnn INT8 在模拟器上失效时，我否决了它并回退到 FP32。</p>
+            <ul class="proof-list">
+              <li><span class="lang-en"><strong>93.76% Top-1</strong> · 4-member serving ensemble / internal validation</span><span class="lang-zh"><strong>93.76% Top-1</strong> · 4 成员 serving 集成 / 内部验证</span></li>
+              <li><span class="lang-en"><strong>92.27% Top-1</strong> · MobileNetV3-Large v10 student / PC evaluation</span><span class="lang-zh"><strong>92.27% Top-1</strong> · MobileNetV3-Large v10 蒸馏学生 / PC 评估</span></li>
+              <li><span class="lang-en"><strong>1/25</strong> · true INT8 attempt / rejected, not deployed</span><span class="lang-zh"><strong>1/25</strong> · 真实 INT8 尝试 / 已否决，未部署</span></li>
+            </ul>
+            <div class="card-tags"><span class="tag">PyTorch</span><span class="tag">CLIP</span><span class="tag">DINOv2</span><span class="tag">MobileNetV3</span><span class="tag">ncnn</span><span class="tag"><span class="lang-en">Model evaluation</span><span class="lang-zh">模型评估</span></span></div>
+          </article>
+
+          <article class="expertise-card reveal">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+              <span class="card-index" aria-hidden="true">02</span>
+            </div>
+            <h3><span class="lang-en">Full-Stack Development</span><span class="lang-zh">全栈开发</span></h3>
+            <p class="card-copy lang-en">Products where the whole path holds. From FastAPI services and SSE protocol edges to native web interfaces and tool permissions, I build across the stack — with explicit states for denial, timeout and recovery.</p>
+            <p class="card-copy lang-zh">让整条链路都可靠的产品。从 FastAPI 服务、SSE 协议边缘，到原生 Web 前端与工具权限，我跨层构建，并为拒绝、超时和恢复设计明确状态。</p>
+            <ul class="proof-list">
+              <li><span class="lang-en">FastAPI · SQLite · JWT · HTTP/SSE</span><span class="lang-zh">FastAPI · SQLite · JWT · HTTP/SSE</span></li>
+              <li><span class="lang-en">OpenAI-compatible <strong>/v1</strong> edge · MCP stdio/JSON-RPC</span><span class="lang-zh">OpenAI 兼容 <strong>/v1</strong> 边缘 · MCP stdio/JSON-RPC</span></li>
+              <li><span class="lang-en"><strong>Four permission tiers</strong> · application-level approvals &amp; rollback</span><span class="lang-zh"><strong>四档权限</strong> · 应用层审批与回滚</span></li>
+            </ul>
+            <div class="card-tags"><span class="tag">Python</span><span class="tag">JavaScript / TypeScript</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">JWT</span><span class="tag">Node.js</span></div>
+          </article>
+
+          <article class="expertise-card reveal">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/><path d="M10 11h4v2h-4z"/></svg></span>
+              <span class="card-index" aria-hidden="true">03</span>
+            </div>
+            <h3><span class="lang-en">Edge AI &amp; Embedded Systems</span><span class="lang-zh">端侧 AI 与嵌入式系统</span></h3>
+            <p class="card-copy lang-en">Intelligence closer to the user, with the caveats attached. I integrated FP32 ncnn into a HarmonyOS NEXT client and studied quantisation honestly — keeping PC results, emulator evidence and phone claims strictly separate.</p>
+            <p class="card-copy lang-zh">让智能更靠近用户，同时保留必要的边界说明。我把 FP32 ncnn 集成进 HarmonyOS NEXT 客户端，并诚实研究量化——严格区分 PC 结果、模拟器证据与真机主张。</p>
+            <ul class="proof-list">
+              <li><span class="lang-en"><strong>FP32 ncnn</strong> on-device path · API 24 x86_64 emulator</span><span class="lang-zh"><strong>FP32 ncnn</strong> 端侧路径 · API 24 x86_64 模拟器</span></li>
+              <li><span class="lang-en"><strong>24/25</strong> emulator demo · 80 ms mean UI time</span><span class="lang-zh"><strong>24/25</strong> 模拟器演示集 · UI 平均 80 ms</span></li>
+              <li><span class="lang-en">Raw-manifest delivery &amp; generation rollback · experimental, default off</span><span class="lang-zh">原始 manifest 交付与代际回滚 · 实验性、默认关闭</span></li>
+            </ul>
+            <div class="card-tags"><span class="tag">ncnn</span><span class="tag">MobileNetV3</span><span class="tag">HarmonyOS NEXT</span><span class="tag"><span class="lang-en">Model delivery</span><span class="lang-zh">模型交付</span></span><span class="tag"><span class="lang-en">OTA rollback</span><span class="lang-zh">OTA 回滚</span></span></div>
+          </article>
+
+          <article class="expertise-card reveal">
+            <div class="card-top">
+              <span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5.5h4M10.5 18.5h3"/></svg></span>
+              <span class="card-index" aria-hidden="true">04</span>
+            </div>
+            <h3><span class="lang-en">HarmonyOS Development</span><span class="lang-zh">HarmonyOS 开发</span></h3>
+            <p class="card-copy lang-en">Native experiences, engineered end to end. ArkTS and ArkUI work spanning interaction design, on-device inference, state guards and FastAPI integration — verified through emulator captures and tests, not retail-phone claims.</p>
+            <p class="card-copy lang-zh">把原生体验从交互做到工程闭环。工作覆盖 ArkTS 与 ArkUI 交互设计、端侧推理、状态守卫和 FastAPI 整合——以模拟器截图与测试为证，不冒称真机表现。</p>
+            <ul class="proof-list">
+              <li><span class="lang-en"><strong>206 / 206</strong> ArkTS unit tests</span><span class="lang-zh"><strong>206 / 206</strong> ArkTS 单元测试</span></li>
+              <li><span class="lang-en"><strong>192 passed + 1 skipped</strong> · backend test record</span><span class="lang-zh"><strong>192 通过 + 1 跳过</strong> · 后端测试记录</span></li>
+              <li><span class="lang-en">Account epoch &amp; stale-response guards</span><span class="lang-zh">账号 epoch 与迟到响应守卫</span></li>
+            </ul>
+            <div class="card-tags"><span class="tag">ArkTS</span><span class="tag">ArkUI</span><span class="tag">HarmonyOS NEXT</span><span class="tag"><span class="lang-en">State guards</span><span class="lang-zh">状态守卫</span></span><span class="tag"><span class="lang-en">API integration</span><span class="lang-zh">接口整合</span></span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected work -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="lang-en">03 / Selected work</span><span class="lang-zh">03 / 代表项目</span></p>
+            <h2 class="section-title" id="work-title">
+              <span class="lang-en">Systems that <em>show their work.</em></span>
+              <span class="lang-zh">经得起审视的<em>系统。</em></span>
+            </h2>
+          </div>
+          <p class="section-intro lang-en">Two flagship projects, shown with the numbers that matter, the scope they belong to, and the results that did not survive testing.</p>
+          <p class="section-intro lang-zh">两个代表项目，连同重要数字、适用口径，以及那些没有通过测试却仍被保留的结果。</p>
+        </div>
+
+        <div class="work-list">
+          <!-- Project 01: SmartKitchen -->
+          <article class="project-card reveal" aria-labelledby="project-smartkitchen-title">
+            <div class="project-grid">
+              <div class="project-media">
+                <div class="device-stage">
+                  <img class="phone-shot" src="assets/img/smartkitchen-today.png" width="280" height="620" loading="lazy" decoding="async" alt="SmartKitchen Today screen: photo-led meal logging from a HarmonyOS emulator">
+                  <img class="phone-shot phone-shot--center" src="assets/img/smartkitchen-recognition.png" width="280" height="620" loading="lazy" decoding="async" alt="SmartKitchen on-device recognition and portion confirmation screen">
+                  <img class="phone-shot" src="assets/img/smartkitchen-nutrition.png" width="280" height="620" loading="lazy" decoding="async" alt="SmartKitchen nutrition history screen with a seven-day intake chart">
+                </div>
+                <p class="media-caption">
+                  <span class="lang-en">HarmonyOS API 24 x86_64 emulator captures — not retail-phone or production screenshots. The nutrition screen's synthetic account label was removed.</span>
+                  <span class="lang-zh">HarmonyOS API 24 x86_64 模拟器截图，并非零售真机或生产截图。营养记录页中的合成账号标签已移除。</span>
+                </p>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-num">01</span>
+                  <span class="lang-en">Flagship case · Personal graduation project</span>
+                  <span class="lang-zh">代表案例 · 个人毕业设计</span>
+                </div>
+                <h3 class="project-title" id="project-smartkitchen-title">
+                  <span class="lang-en">SmartKitchen</span>
+                  <span class="lang-zh">SmartKitchen <span class="project-title-zh">食光记</span></span>
+                </h3>
+                <p class="project-tagline lang-en">From one photo to a recorded meal.</p>
+                <p class="project-tagline lang-zh">从一张照片，到一顿饭的记录。</p>
+                <p class="project-desc lang-en">A local-first AI kitchen and nutrition assistant for HarmonyOS NEXT: photo → on-device recognition → confirmed ingredients and portions → meal history, reports, recipes and guided cooking. The device path runs FP32 ncnn; a distilled MobileNetV3-Large student was evaluated separately on PC.</p>
+                <p class="project-desc lang-zh">面向 HarmonyOS NEXT 的本地优先 AI 厨房与营养助手：拍照 → 端侧识别 → 用户确认食材与份量 → 饮食记录、营养报告、菜谱与专注烹饪。端侧路径使用 FP32 ncnn；另有一个在 PC 上独立评估的 MobileNetV3-Large 蒸馏学生。</p>
+                <dl class="stat-grid">
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">Top-1 · Ensemble</span><span class="lang-zh">Top-1 · 四成员集成</span></dt>
+                    <dd class="stat-value">93.76%</dd>
+                    <dd class="stat-note"><span class="lang-en">Internal validation · 25 classes · 2,511 / 2,678</span><span class="lang-zh">内部验证 · 25 类菜品 · 2,511 / 2,678</span></dd>
+                  </div>
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">Top-1 · Student</span><span class="lang-zh">Top-1 · 蒸馏学生</span></dt>
+                    <dd class="stat-value">92.27%</dd>
+                    <dd class="stat-note"><span class="lang-en">PC evaluation · v10 · Top-3 98.66%</span><span class="lang-zh">PC 评估 · v10 · Top-3 98.66%</span></dd>
+                  </div>
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">FP32 ncnn</span><span class="lang-zh">FP32 ncnn 端侧</span></dt>
+                    <dd class="stat-value">24 / 25</dd>
+                    <dd class="stat-note"><span class="lang-en">Emulator demo · 80 ms mean UI time</span><span class="lang-zh">模拟器演示集 · UI 平均 80 ms</span></dd>
+                  </div>
+                </dl>
+                <div class="callout">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.7 19.5h18.6L12 3Z"/><path d="M12 9v5M12 17h.01"/></svg>
+                  <p style="margin:0">
+                    <span class="lang-en"><strong>The result we kept:</strong> a true INT8 trial fell to 1/25 on the emulator. It was rejected, not deployed, and FP32 was restored. The negative result stays in the record.</span>
+                    <span class="lang-zh"><strong>被保留的负结果：</strong>真实 INT8 尝试在模拟器上跌至 1/25。它被否决、未部署，并回退到 FP32。这个负结果保留在记录中。</span>
+                  </p>
+                </div>
+                <div class="project-tags" aria-label="Technologies">
+                  <span class="tag">HarmonyOS NEXT</span><span class="tag">ArkTS</span><span class="tag">ArkUI</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">ncnn</span><span class="tag">MobileNetV3</span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-primary lang-en" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/SmartKitchen/README_EN.md" target="_blank" rel="noopener noreferrer">Read the full case <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="btn btn-primary lang-zh" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/SmartKitchen/README.md" target="_blank" rel="noopener noreferrer">阅读完整案例 <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Hanlin Console -->
+          <article class="project-card project-card--reverse reveal" aria-labelledby="project-hanlin-title">
+            <div class="project-grid">
+              <div class="project-media">
+                <div class="browser-frame">
+                  <div class="browser-bar" aria-hidden="true">
+                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                    <span class="browser-url">localhost / hanlin-console — synthetic demo</span>
+                  </div>
+                  <img src="assets/img/hanlin-console.png" width="1440" height="900" loading="lazy" decoding="async" alt="Hanlin Console synthetic demo: local multi-model workspace with three modes and four permission tiers">
+                </div>
+                <p class="media-caption">
+                  <span class="lang-en">Synthetic demo: an isolated copy with a local stub model registry and five synthetic sessions, watermarked “SYNTHETIC DEMO”. No real model inference was executed.</span>
+                  <span class="lang-zh">合成演示：隔离副本、本地桩模型注册与 5 条合成会话，界面带“SYNTHETIC DEMO”水印；未执行真实模型推理。</span>
+                </p>
+              </div>
+              <div class="project-content">
+                <div class="project-meta">
+                  <span class="project-num">02</span>
+                  <span class="lang-en">Multi-model systems · Engineering case</span>
+                  <span class="lang-zh">多模型系统 · 工程案例</span>
+                </div>
+                <h3 class="project-title" id="project-hanlin-title">
+                  <span class="lang-en">Hanlin Console</span>
+                  <span class="lang-zh">Hanlin Console <span class="project-title-zh">翰林控制台</span></span>
+                </h3>
+                <p class="project-tagline lang-en">A local bench of models, turned into an auditable pipeline.</p>
+                <p class="project-tagline lang-zh">把本地多模型，编成可审计的工程流水线。</p>
+                <p class="project-desc lang-en">A local-first multi-model coding console built with FastAPI and a native web front end. Three fixed workflows — routed chat with a bounded tool loop, a fixed-role council, and a serial isolated duel — pass through permission, approval and audit layers, with pre-write backup and rollback on failed checks.</p>
+                <p class="project-desc lang-zh">本地优先的多模型编码控制台，采用 FastAPI 与原生 Web 前端。三种固定工作模式——带工具循环与审批的路由对话、固定角色合议、串行隔离的两候选对决——都经过权限、审批与审计层，并配有写入前备份和校验失败回滚。</p>
+                <dl class="stat-grid">
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">Permission tiers</span><span class="lang-zh">权限档位</span></dt>
+                    <dd class="stat-value">4</dd>
+                    <dd class="stat-note"><span class="lang-en">Read-only / plan / ask / trusted-auto</span><span class="lang-zh">只读 / 计划 / 逐次询问 / 自动</span></dd>
+                  </div>
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">Tests passed</span><span class="lang-zh">测试通过</span></dt>
+                    <dd class="stat-value">186</dd>
+                    <dd class="stat-note"><span class="lang-en">+1 skipped · audit copy, expected env*</span><span class="lang-zh">+1 跳过 · 审计副本，预期环境*</span></dd>
+                  </div>
+                  <div class="stat">
+                    <dt class="stat-label"><span class="lang-en">Fixed workflows</span><span class="lang-zh">固定工作模式</span></dt>
+                    <dd class="stat-value">3</dd>
+                    <dd class="stat-note"><span class="lang-en">Routed chat · council · serial duel</span><span class="lang-zh">路由对话 · 合议 · 串行对决</span></dd>
+                  </div>
+                </dl>
+                <div class="callout">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.7 19.5h18.6L12 3Z"/><path d="M12 9v5M12 17h.01"/></svg>
+                  <p style="margin:0">
+                    <span class="lang-en"><strong>What it is not:</strong> no autonomous planner, swarm, parallel development, auto-merge or OS sandbox. “Independent review” is LLM-as-judge, not a security audit. Tests ran only in a private audit copy; remote CI was not verified.</span>
+                    <span class="lang-zh"><strong>它不是什么：</strong>不是自主 planner、swarm、并行开发、自动合并或 OS 沙箱。“独立审查”是 LLM-as-judge，不是安全审计。测试只在私有审计副本中复跑，远程 CI 未验证。</span>
+                  </p>
+                </div>
+                <p class="media-caption" style="margin:-8px 0 21px">
+                  <span class="lang-en">*Expected model-directory environment: 186 passed + 1 skipped. Default environment: 185 passed + 1 failed + 1 skipped; the failure was a hard-coded legacy model-drive path.</span>
+                  <span class="lang-zh">*预期模型目录环境：186 通过 + 1 跳过。默认环境：185 通过 + 1 失败 + 1 跳过；失败源于硬编码的旧模型盘路径。</span>
+                </p>
+                <div class="project-tags" aria-label="Technologies">
+                  <span class="tag">FastAPI</span><span class="tag"><span class="lang-en">Native Web</span><span class="lang-zh">原生 Web</span></span><span class="tag">OpenAI-compatible SSE</span><span class="tag">MCP</span><span class="tag"><span class="lang-en">Permissions</span><span class="lang-zh">权限</span></span><span class="tag"><span class="lang-en">Audit &amp; rollback</span><span class="lang-zh">审计与回滚</span></span>
+                </div>
+                <div class="project-actions">
+                  <a class="btn btn-primary lang-en" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/Multi-Agent/README_EN.md" target="_blank" rel="noopener noreferrer">Read the full case <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                  <a class="btn btn-primary lang-zh" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/Multi-Agent/README.md" target="_blank" rel="noopener noreferrer">阅读完整案例 <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Developer tooling -->
+        <div class="toolbox reveal" aria-labelledby="toolbox-title">
+          <div>
+            <span class="toolbox-kicker"><span class="lang-en">Also in the workshop</span><span class="lang-zh">也在打磨的工具</span></span>
+            <h3 id="toolbox-title"><span class="lang-en">Small tools, same discipline.</span><span class="lang-zh">小工具，同样认真。</span></h3>
+            <p class="toolbox-intro lang-en">Beyond the flagships, I build focused developer tooling for DeepSeek Harness — documented with the same regard for scope and limits.</p>
+            <p class="toolbox-intro lang-zh">除了两个代表项目，我也为 DeepSeek Harness 构建专注的开发者工具——同样交代适用范围与限制。</p>
+            <a class="btn btn-secondary lang-en" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/Other-Projects/README_EN.md" target="_blank" rel="noopener noreferrer">Tooling notes <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="btn btn-secondary lang-zh" href="https://github.com/spike-faye-lei/Engineering-Portfolio/blob/main/projects/Other-Projects/README.md" target="_blank" rel="noopener noreferrer">工具说明 <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </div>
+          <div class="tool-list">
+            <div class="tool-item">
+              <span class="tool-num" aria-hidden="true">01</span>
+              <div>
+                <h4><code>dsh-harmonyos-arkts</code></h4>
+                <p class="lang-en">A HarmonyOS NEXT / ArkTS development and code-review plugin for DeepSeek Harness: two skills, 15 reference documents and 18 eval cases. A build-time check guards the sidebar panel against drift from the knowledge baseline. Not an official Huawei product; the audited snapshot has no formal test suite.</p>
+                <p class="lang-zh">面向 DeepSeek Harness 的 HarmonyOS NEXT / ArkTS 开发与代码审查插件：2 个技能、15 份参考文档、18 个评估用例。构建期检查用于防止侧边栏面板与知识基线漂移。非华为官方产品；审计快照中没有正式测试套件。</p>
+              </div>
+            </div>
+            <div class="tool-item">
+              <span class="tool-num" aria-hidden="true">02</span>
+              <div>
+                <h4><code>dsh-draft-counter</code></h4>
+                <p class="lang-en">A small DeepSeek Harness Web plugin that shows a live Unicode code-point count in the composer toolbar, toggling between characters and lines with theme tokens and zh/en locales. Eight files, about 6.9 KB — included for range, not as a core claim.</p>
+                <p class="lang-zh">一个小巧的 DeepSeek Harness Web 插件：在输入框工具栏实时显示 Unicode 码点计数，点击切换字符/行数，使用主题 token 与中英 locale。8 个文件、约 6.9 KB——用于展示工具广度，并非核心能力主张。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <div class="approach-wrap" id="approach">
+      <div class="container">
+        <section class="principles reveal" aria-labelledby="principles-title">
+          <div class="principles-head">
+            <div>
+              <p class="eyebrow"><span class="lang-en">04 / How I work</span><span class="lang-zh">04 / 工作方法</span></p>
+              <h2 class="section-title" id="principles-title">
+                <span class="lang-en">The scope travels with <em>the number.</em></span>
+                <span class="lang-zh">结论走到哪里，<em>口径就跟到哪里。</em></span>
+              </h2>
+            </div>
+            <p class="principles-lead lang-en">Anyone can quote a metric. Good engineering makes the context impossible to lose.</p>
+            <p class="principles-lead lang-zh">任何人都能引用一个指标。好的工程，让它的上下文无处可丢。</p>
+          </div>
+          <div class="principles-grid">
+            <div class="principle">
+              <span class="principle-num">01</span>
+              <div>
+                <h3><span class="lang-en">Evidence before conclusions.</span><span class="lang-zh">先有证据，再下结论。</span></h3>
+                <p class="lang-en">Every number carries its dataset, environment, sample size and limits. Negative results stay; retired numbers are not reused.</p>
+                <p class="lang-zh">每个数字都带着数据集、环境、样本量和边界。负结果被保留，退役的数字不再复用。</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-num">02</span>
+              <div>
+                <h3><span class="lang-en">Boundaries are part of the design.</span><span class="lang-zh">边界是设计的一部分。</span></h3>
+                <p class="lang-en">Local-first defaults, least privilege, approvals, path containment and no credentials in repositories. Safety belongs in the system, not in a disclaimer.</p>
+                <p class="lang-zh">本地优先的默认设置、最小权限、审批、路径隔离，以及仓库中不存放凭据。安全属于系统本身，而不是一句免责声明。</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-num">03</span>
+              <div>
+                <h3><span class="lang-en">Define failure states first.</span><span class="lang-zh">先定义失败状态。</span></h3>
+                <p class="lang-en">A recogniser can be unavailable. A model can be missing. A network can time out. Systems should degrade explicitly rather than pretend to succeed.</p>
+                <p class="lang-zh">识别器可能不可用，模型可能缺失，网络可能超时。系统应当显式降级，而不是假装成功。</p>
+              </div>
+            </div>
+            <div class="principle">
+              <span class="principle-num">04</span>
+              <div>
+                <h3><span class="lang-en">Write for the next reader.</span><span class="lang-zh">为下一位读者而写。</span></h3>
+                <p class="lang-en">Runnable samples, checkable CSVs and clear notes on what was omitted. AI is a tool; architecture choices, integration and final verification are my responsibility.</p>
+                <p class="lang-zh">可运行的样例、可核查的 CSV，以及清楚说明省略了什么。AI 是工具；架构取舍、整合与最终验证由我负责。</p>
+              </div>
+            </div>
+          </div>
+          <div class="ai-note">
+            <span class="ai-note-label"><span class="lang-en">On AI assistance</span><span class="lang-zh">关于 AI 辅助</span></span>
+            <p class="lang-en">AI coding and review assistants were used during development. <strong>Decisions, integration and final verification remained mine.</strong> I don't present a framework's or an assistant's capability as my own.</p>
+            <p class="lang-zh">开发过程中使用了 AI 编码与审查助手。<strong>最终决策、整合与验证由我本人负责。</strong>我不会把框架或助手的能力包装成自己的能力。</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Toolkit -->
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="lang-en">05 / Toolkit</span><span class="lang-zh">05 / 技术栈</span></p>
+            <h2 class="section-title" id="stack-title">
+              <span class="lang-en">Tools are the surface. <em>Judgement is the work.</em></span>
+              <span class="lang-zh">工具只是表层，<em>判断才是工作。</em></span>
+            </h2>
+          </div>
+          <p class="section-intro lang-en">Technologies with documented use in the projects above — nothing added just to fill a keyword list.</p>
+          <p class="section-intro lang-zh">以下技术均在上述项目中有实际使用记录——不为填充关键词而堆砌。</p>
+        </div>
+
+        <div class="stack-list">
+          <div class="stack-row reveal">
+            <span class="stack-index">01</span>
+            <h3><span class="lang-en">Languages</span><span class="lang-zh">编程语言</span></h3>
+            <div class="chip-row"><span class="chip">Python</span><span class="chip">JavaScript / TypeScript</span><span class="chip">ArkTS</span><span class="chip">SQL</span></div>
+          </div>
+          <div class="stack-row reveal">
+            <span class="stack-index">02</span>
+            <h3><span class="lang-en">Backend &amp; protocols</span><span class="lang-zh">后端与协议</span></h3>
+            <div class="chip-row"><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">JWT</span><span class="chip">HTTP / SSE</span><span class="chip"><span class="lang-en">OpenAI-compatible APIs</span><span class="lang-zh">OpenAI 兼容接口</span></span><span class="chip">MCP stdio / JSON-RPC</span></div>
+          </div>
+          <div class="stack-row reveal">
+            <span class="stack-index">03</span>
+            <h3><span class="lang-en">AI &amp; edge</span><span class="lang-zh">AI 与端侧</span></h3>
+            <div class="chip-row"><span class="chip">PyTorch</span><span class="chip">CLIP</span><span class="chip">DINOv2</span><span class="chip">YOLO11L-seg <small><span class="lang-en">research</span><span class="lang-zh">研究</span></small></span><span class="chip">MobileNetV3</span><span class="chip">ncnn</span></div>
+          </div>
+          <div class="stack-row reveal">
+            <span class="stack-index">04</span>
+            <h3><span class="lang-en">Platform &amp; verification</span><span class="lang-zh">平台与验证</span></h3>
+            <div class="chip-row"><span class="chip">HarmonyOS NEXT</span><span class="chip">ArkUI</span><span class="chip">pytest</span><span class="chip">Node.js built-in test runner</span><span class="chip">Git</span><span class="chip">Chrome DevTools Protocol</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / GitHub -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="eyebrow"><span class="lang-en">06 / GitHub &amp; contact</span><span class="lang-zh">06 / GitHub 与联系</span></p>
+            <h2 class="contact-title" id="contact-title">
+              <span class="lang-en">Good work is <em>open to inspection.</em></span>
+              <span class="lang-zh">好的工程，<em>经得起公开检验。</em></span>
+            </h2>
+            <p class="contact-copy lang-en">Explore the full <strong>Engineering-Portfolio</strong> for complete case studies, benchmark tables, negative results, architecture notes and selected code samples — all readable without access to any private repository.</p>
+            <p class="contact-copy lang-zh">访问完整的 <strong>Engineering-Portfolio</strong>，阅读详细案例、基准数据、负结果、架构说明与精选代码样例——全部内容均可独立阅读，无需访问任何私有仓库。</p>
+            <div class="role-line">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.2"/></svg>
+              <span class="lang-en"><strong>Open to roles</strong> in AI application engineering, full-stack development, edge AI, model evaluation &amp; optimisation, and multi-model systems engineering.</span>
+              <span class="lang-zh"><strong>开放工作机会：</strong>AI 应用工程、全栈开发、端侧 AI、模型评估与优化、多模型系统工程。</span>
+            </div>
+          </div>
+
+          <div class="connect-card reveal">
+            <div class="connect-head">
+              <span class="github-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.72 2.64 1.23 3.28.94.1-.73.4-1.23.72-1.51-2.5-.29-5.14-1.25-5.14-5.55 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.15 3.1-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.31-2.64 5.25-5.16 5.53.41.35.77 1.04.77 2.1v3.12c0 .3.2.65.78.54A11.3 11.3 0 0 0 12 .7Z"/></svg></span>
+              <div>
+                <p class="connect-kicker"><span class="lang-en">Public portfolio · GitHub</span><span class="lang-zh">公开作品集 · GitHub</span></p>
+                <h3 class="connect-title">Engineering-Portfolio</h3>
+              </div>
+            </div>
+            <p class="connect-desc lang-en">Evidence-first engineering, in the open. Complete cases, benchmarks and selected code — with the limits left in.</p>
+            <p class="connect-desc lang-zh">以证据为先的工程记录，公开可读。完整案例、基准与精选代码——限制条件同样保留。</p>
+            <div class="connect-actions">
+              <a class="btn btn-primary btn-block" href="https://github.com/spike-faye-lei/Engineering-Portfolio" target="_blank" rel="noopener noreferrer">
+                <span class="lang-en">Open the full portfolio</span><span class="lang-zh">打开完整作品集</span>
+                <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <a class="btn btn-quiet btn-block" href="https://github.com/spike-faye-lei" target="_blank" rel="noopener noreferrer">
+                <span class="lang-en">Visit github.com/spike-faye-lei</span><span class="lang-zh">访问 github.com/spike-faye-lei</span>
+                <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <div class="connect-foot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 19.5l1.1-4A8 8 0 1 1 20 11.5Z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>
+              <span class="lang-en">Questions, roles or technical discussion? <a href="https://github.com/spike-faye-lei/Engineering-Portfolio/issues" target="_blank" rel="noopener noreferrer">Open an issue on GitHub</a> — it's the best way to reach me. No personal email is published.</span>
+              <span class="lang-zh">有工作机会、项目问题或技术交流？欢迎在 GitHub 上<a href="https://github.com/spike-faye-lei/Engineering-Portfolio/issues" target="_blank" rel="noopener noreferrer">提交 Issue</a>，这是联系我最直接的方式。本站不公开个人邮箱。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="footer-brand" href="#top" aria-label="Hu Lei — back to top">
+          <img class="brand-mark" src="assets/favicon.svg" width="28" height="28" alt="">
+          <span>Hu Lei · Independent Developer</span>
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about"><span class="lang-en">About</span><span class="lang-zh">关于</span></a>
+          <a href="#work"><span class="lang-en">Selected work</span><span class="lang-zh">代表项目</span></a>
+          <a href="#stack"><span class="lang-en">Toolkit</span><span class="lang-zh">技术栈</span></a>
+          <a href="https://github.com/spike-faye-lei" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="#top"><span class="lang-en">Back to top ↑</span><span class="lang-zh">回到顶部 ↑</span></a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        <p><span class="lang-en">© 2026 Hu Lei. Site and project materials are original unless attributed.</span><span class="lang-zh">© 2026 胡磊（Hu Lei）。除另有标注外，本站与项目材料均为原创。</span></p>
+        <p><span class="lang-en">No analytics or third-party scripts. Language and appearance preferences stay in your browser.</span><span class="lang-zh">无分析追踪或第三方脚本；语言与外观偏好仅保存在你的浏览器中。</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
